@@ -26,7 +26,7 @@
       "servesCuisine": "Churrasco brasileiro",
       "telephone": "+55-34-99195-6695",
       "url": "https://www.instagram.com/costela.vip/",
-      "sameAs": ["https://www.instagram.com/costela.vip/"],
+      "sameAs": ["https://www.instagram.com/costela.vip/", "https://instadelivery.com.br/costelavip"],
       "address": { "@type": "PostalAddress", "addressLocality": "Uberaba", "addressRegion": "MG", "addressCountry": "BR" },
       "areaServed": { "@type": "City", "name": "Uberaba, MG" },
       "openingHoursSpecification": {
@@ -335,6 +335,21 @@
       .how-item .hn { flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--ember); color: #fff; font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 1.35rem; display: grid; place-items: center; }
       .how-item h3 { font-size: 1.3rem; font-weight: 600; }
       .how-item p { margin: 0.25rem 0 0; color: var(--ink-2); font-size: 0.98rem; }
+      .alt-order {
+        background: #17100a; border: 1px solid #3a2b1b; border-radius: var(--radius);
+        padding: 1.4rem 1.3rem; color: #fdf6ec;
+      }
+      .alt-order .ao-kicker {
+        font-size: 0.8rem; font-weight: 700; letter-spacing: 0.14em;
+        text-transform: uppercase; color: #ffb03a;
+      }
+      .alt-order h3 { font-size: 1.7rem; font-weight: 700; color: #fff; margin-top: 0.35rem; }
+      .alt-order p { margin: 0.55rem 0 1.15rem; color: #ecd9bd; font-size: 0.98rem; }
+      .alt-order .btn { width: 100%; }
+      .alt-order .ao-url {
+        display: block; margin-top: 0.8rem; text-align: center;
+        font-size: 0.9rem; font-weight: 600; color: #e8d5ba; overflow-wrap: anywhere;
+      }
 
       /* ---------- Depoimentos ---------- */
       .testimonials { padding-top: 0; }
@@ -386,6 +401,7 @@
       details.faq-item[open ] summary .plus { transform: rotate(45deg); }
       details.faq-item .faq-body { padding: 0 1.2rem 1.15rem; color: var(--ink-2); }
       details.faq-item .faq-body p { margin: 0; }
+      details.faq-item .faq-body a { color: var(--ember); font-weight: 600; }
 
       /* ---------- Final CTA / footer ---------- */
       .final { background: #17100a; color: #fdf6ec; border-radius: 26px; padding: clamp(2.2rem, 6vw, 3.6rem); text-align: center; position: relative; overflow: hidden; }
@@ -795,6 +811,16 @@
               <div class="how-item"><span class="hn">2</span><div><h3>Você pede pelo WhatsApp</h3><p>Monte o pedido aqui no site ou chame direto no WhatsApp (34) 99195-6695. Confirmamos tudo na conversa.</p></div></div>
               <div class="how-item"><span class="hn">3</span><div><h3>A costela vai ao defumador</h3><p>Sua costela entra no lote e passa mais de 14 horas no bafo, até o ponto perfeito.</p></div></div>
               <div class="how-item"><span class="hn">4</span><div><h3>Domingo, na sua mesa</h3><p>Entregamos aos domingos, das 11h30 às 16h, em Uberaba. Fatiada, suculenta e pronta para servir.</p></div></div>
+              <div class="alt-order">
+                <span class="ao-kicker">Peça também por</span>
+                <h3>Insta Delivery</h3>
+                <p>Prefere pedir pelo aplicativo? A Costela VIP também está no Insta Delivery — é só tocar e fazer seu pedido por lá.</p>
+                <a class="btn btn-ember" href="https://instadelivery.com.br/costelavip" target="_blank" rel="noopener">
+                  Pedir no Insta Delivery
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                </a>
+                <span class="ao-url">instadelivery.com.br/costelavip</span>
+              </div>
             </div>
           </div>
         </div>
@@ -826,7 +852,7 @@
           <div class="faq reveal">
             <details class="faq-item">
               <summary>Como faço o pedido? <span class="plus">+</span></summary>
-              <div class="faq-body"><p>Pelo WhatsApp (34) 99195-6695. Você pode montar o pedido aqui no site, na seção “Monte seu pedido”, que a mensagem já vai preenchida — ou chamar direto no WhatsApp. Os pedidos abrem às quintas-feiras.</p></div>
+              <div class="faq-body"><p>Pelo WhatsApp (34) 99195-6695 ou pelo <a href="https://instadelivery.com.br/costelavip" target="_blank" rel="noopener">Insta Delivery</a>. Você pode montar o pedido aqui no site, na seção “Monte seu pedido”, que a mensagem já vai preenchida — ou chamar direto no WhatsApp. Os pedidos abrem às quintas-feiras.</p></div>
             </details>
             <details class="faq-item">
               <summary>Quando vocês entregam? <span class="plus">+</span></summary>
@@ -877,7 +903,7 @@
           </div>
           <div>
             <h3>Pedidos</h3>
-            <p style="margin:0">WhatsApp: <a href="https://wa.me/5534991956695" target="_blank" rel="noopener">(34) 99195-6695</a><br />Pedidos abrem às quintas-feiras</p>
+            <p style="margin:0">WhatsApp: <a href="https://wa.me/5534991956695" target="_blank" rel="noopener">(34) 99195-6695</a><br />Insta Delivery: <a href="https://instadelivery.com.br/costelavip" target="_blank" rel="noopener">instadelivery.com.br/costelavip</a><br />Pedidos abrem às quintas-feiras</p>
           </div>
           <div>
             <h3>Entregas</h3>
